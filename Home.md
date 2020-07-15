@@ -34,6 +34,7 @@
 </tr>
 <tr>
 <td align="center" colspan="2">
+<h2><a href="https://github.com/Kwaadpepper/Omen/wiki/Omen:-A-laravel-file-manager" >Access wiki</a></h2>
 <h2><a href="https://omen.jeremydev.ovh" >Omen website</a></h2>
 </td>
 </tr>
