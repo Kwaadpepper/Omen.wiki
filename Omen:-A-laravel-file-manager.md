@@ -1,6 +1,11 @@
-# Omen: yet another Laravel file manager
+<img align="left" width="120" height="120" src="https://user-images.githubusercontent.com/6019313/82305874-8ad0d800-99be-11ea-8655-6d3ab5deb43f.png" alt="Omen project icon">
 
-Why this project ?
+# &nbsp;&nbsp;&nbsp; Omen: yet another Laravel file manager
+
+&nbsp;
+&nbsp;
+
+## Why this project ?
 
 Just because I feel the only usable [Laravel](https://laravel.com/) filemanager ([UniSharp's file manager](https://github.com/UniSharp/laravel-filemanager)) is missing some features and because some people like me liked the [Responsive file manager project](https://www.responsivefilemanager.com/) but this last one has very outdated libs inside and won't fit nicely because of its code from another age. I gave [a try to adapt it to Laravel](https://github.com/Kwaadpepper/laravel-responsivefilemanager) but I had to give up since cleaning up and refactoring was so hard, it does not use the MVC model at all.
 
@@ -12,6 +17,12 @@ This project can be used as a standalone or with [TinyMCE](https://www.tiny.clou
 ***
 
 * Installation
+* Configuration
+* Developpement
+* How to contribute
+* About CSRF
+* About CSP policies
+* More about HTTP Headers
 
 
 **Missing Features**
