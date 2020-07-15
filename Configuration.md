@@ -27,4 +27,4 @@ description:&nbsp;*(Boolean)* You can change this value on your laravel config f
 
 #### omen.urlPrefix
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`omenfilemanager`<br>
-description:&nbsp;*(String)* Set a string here to set the url
+description:&nbsp;*(String)* Set a string here to set the base url used to display omen file manager. Be warn that it will not work if it matches an existing file or an already existing route.
