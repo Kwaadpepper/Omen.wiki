@@ -16,7 +16,7 @@ This project can be used as a standalone or with [TinyMCE](https://www.tiny.clou
 
 ***
 
-* Installation
+* [Installation](https://github.com/Kwaadpepper/Omen/wiki/Installation#installation)
 * Configuration
 * Developpement
 * How to contribute
