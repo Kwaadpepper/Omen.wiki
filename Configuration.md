@@ -9,9 +9,9 @@
   * [omen.privateDisk](#privatedisk)
   * [omen.privatePath](#privatepath)
   * [omen.defaultvisibility](#defaultvisibility)
-  * [omen.showFileTypes](#showfiletypes)
-  * [omen.showFileTypes](#showfiletypes)
-  * [omen.showFileTypes](#showfiletypes)
+  * [omen.autorizedUploadExtensions](#autorizeduploadextensions)
+  * [omen.deniedUploadExtensions](#denieduploadextensions)
+  * [omen.maxUploadSize](#maxuploadsize)
   * [omen.showFileTypes](#showfiletypes)
   * [omen.showFileTypes](#showfiletypes)
   * [omen.showFileTypes](#showfiletypes)
@@ -61,5 +61,25 @@ accepted:&nbsp;&nbsp;`private` or `public`
 #### omen.showFileTypes
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 'file', 'image', 'video', 'audio', 'archive' ]`<br>
 description:&nbsp;*(Array)* File types to display, this does not prevent from uploading some file types, yet?<br>
+
+#### omen.autorizedUploadExtensions
+default:<br>
+    [
+        'ext_img'       => ['jpg', 'jpeg', 'png', 'gif', 'bmp', 'svg', 'ico'],
+        'ext_file'      => ['doc', 'docx', 'rtf', 'pdf', 'xls', 'xlsx', 'txt', 'csv', 'html', 'xhtml', 'psd', 'sql', 'log', 'fla', 'xml', 'ade', 'adp', 'mdb', 'accdb', 'ppt', 'pptx', 'odt', 'ots', 'ott', 'odb', 'odg', 'otp', 'otg', 'odf', 'ods', 'odp', 'css', 'ai', 'kmz', 'dwg', 'dxf', 'hpgl', 'plt', 'spl', 'step', 'stp', 'iges', 'igs', 'sat', 'cgm', 'tiff'],
+        'ext_video'     => ['mov', 'mpeg', 'm4v', 'mp4', 'avi', 'mpg', 'wma', "flv", "webm"],
+        'ext_audio'     => ['mp3', 'mpga', 'm4a', 'ac3', 'aiff', 'mid', 'ogg', 'wav'],
+        'ext_archive'   => ['zip', 'rar', 'gz', 'tar', 'iso', 'dmg', '7z']
+    ]
+description:&nbsp;*(Array)* You have to mention somewhere in the array every authorized file extension to be uploaded.<br>
+It does not have to be split like that, all extension on this array tree are taken in account. If a file ext is not in this list it will be refused on upload. 
+
+#### omen.deniedUploadExtensions
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ 'php', 'exe', 'msi' ]
+description:&nbsp;*(Array)* Place here file extension to refuse on upload. Also files in upload storage with one of these extension won't be shown.
+
+#### omen.maxUploadSize
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`false`<br>
+description:&nbsp;*(False|Integer|String)* PHP will handle uploaded files on its own before letting access eventually. It's handled by two configs in php.ini `upload_max_filesize` and `post_max_size`, they have to be set to a sufficient value. If then you want to restrict uploaded file size, set a value here in bits or in string eg: '3M' or just a byte size like `3145728`<br>
 
 
