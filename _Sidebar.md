@@ -1,5 +1,5 @@
 ### **Navigation**
-### [Omen:-A-laravel-file-manager](Omen:-A-laravel-file-manager)<br>
+### [Omen](Omen:-A-laravel-file-manager)<br>
 ### [Installation](Installation)
 ### [Configuration](Configuration)
 ### [Developpement](Developpement)
