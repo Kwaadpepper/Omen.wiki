@@ -29,8 +29,9 @@
   * [omen.documentEmbedViewer](#omendocumentembedviewer)
   * [omen.enableShorcuts](#omenenableshorcuts)
   * [omen.shorcuts](#omenshorcuts)
-  * [omen.csp](#omencsp)
-  * [omen.doubleClickToOpen](#omendoubleclicktoopen)
+  * [omen.csp](#omencsp)useXFrameOptions
+  * [omen.useXFrameOptions](#oemnusexframeoptions)
+  * *[omen.omenIsLoaded](#omenomenisloaded)*
 
 
 ### Overriding elements
@@ -274,6 +275,31 @@ description:&nbsp;*(Array)* These are the letter of keyboard allowed to work wit
 <p align=right><a href="#configuration">↑ up</a></p>
 
 #### omen.csp
+default:
+
+    [
+        'default-src' => ["'self'", "data:", "blob:"],
+        'script-src' => ["resource://pdf.js/"],
+        'style-src' => ["'self'"],
+        'frame-src' => ["'self'"],
+        'object-src' =>  ["'self'", "blob:"],
+        'base-uri' => ["'self'", "resource://pdf.js/web/"],
+        'media-src' =>  ["'self'", "blob:"]
+    ]
+
+description:&nbsp;*(Array)* Normally you wont have to touch this, however it controls the CSP header sent to the client, there are some work around. But this should be as restrictive as possible for security reasons. [You can check here the rules generated](https://csp-evaluator.withgoogle.com/)
+<br>
+
+<p align=right><a href="#configuration">↑ up</a></p>
+
+#### omen.useXFrameOptions
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
-description:&nbsp;*(Boolean)* Set to true to double on files to trigger the default action (view, or download), if set to false a single click will trigger this action.
+description:&nbsp;*(Boolean)* Send X-Frame-Options header, `false` => `deny`, `true` => `sameorigin`. Please do note that **TinyMCE requires you to set this to true, as it uses an IFrame.
+<br>
+
+<p align=right><a href="#configuration">↑ up</a></p>
+
+#### omen.omenIsLoaded
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
+description:&nbsp;*(Boolean)* **Do not touch this, this is kind of a hack to allow omen to load without publishing config first.
 <br>
