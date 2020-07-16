@@ -9,7 +9,7 @@ For technical issues. If you can please open an issue first and if you can don't
 Also, please provide the Omen error code, and if you can the file and line concerned. The call stack will be useful too.<br>
 at least please follow guide lines for issues.
 
-More info can be found on the [Contributing file](blob/master/CONTRIBUTING.md)
+More info can be found on the [Contributing file](https://github.com/Kwaadpepper/Omen/blob/master/CONTRIBUTING.md)
 
 
 If you wish to add a feature, please open a ticket first, so we could discuss of this and then you could propose a PR.
