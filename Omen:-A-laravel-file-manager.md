@@ -16,10 +16,10 @@ This project can be used as a standalone or with [TinyMCE](https://www.tiny.clou
 
 ***
 
-* [Installation](https://github.com/Kwaadpepper/Omen/wiki/Installation#installation)
-* [Configuration](https://github.com/Kwaadpepper/Omen/wiki/Configuration)
-* Developpement
-* How to contribute
+* [Installation](Installation#installation)
+* [Configuration](Configuration)
+* [Developpement](Developpement)
+* [How to contribute](How-to-contribute)
 * About CSRF
 * About CSP policies
 * More about HTTP Headers
