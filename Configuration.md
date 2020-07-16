@@ -20,6 +20,16 @@
   * [omen.overwriteOnFileCopy](#omenoverwriteonfilecopy)
   * [omen.overwriteOnFileMove](#omenoverwriteonfilemove)
   * [omen.title](#omentitle)
+  * [omen.assetPath](#omenassetpath)
+  * [omen.doubleClickToOpen](#omendoubleclicktoopen)
+  * [omen.locale](#omenlocale)
+  * [omen.forceLocale](#omenforcelocale)
+  * [omen.locales](#omenlocales)
+  * [omen.breadcrumbEllipsis](#omenbreadcrumbellipsis)
+  * [omen.documentEmbedViewer](#omendocumentembedviewer)
+  * [omen.enableShorcuts](#omenenableshorcuts)
+  * [omen.shorcuts](#omenshorcuts)
+  * [omen.csp](#omencsp)
   * [omen.doubleClickToOpen](#omendoubleclicktoopen)
 
 
@@ -147,6 +157,65 @@ description:&nbsp;*(String)* Change this if you want to modify omen asset path/u
 <br>
 
 #### omen.doubleClickToOpen
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
+description:&nbsp;*(Boolean)* Set to true to double on files to trigger the default action (view, or download), if set to false a single click will trigger this action.
+<br>
+
+#### omen.locale
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`config('app.locale', 'en')`<br>
+description:&nbsp;*(String)* Change this to set omen default locale
+<br>
+
+#### omen.forceLocale
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`null`<br>
+description:&nbsp;*(Null|String)* Setting something like `de` will force the usage of German and won't allow any change of the specific locale
+
+#### omen.locales
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Omen available translations on every release**<br>
+description:&nbsp;*(Array)* This contains locales that omen should allow user to display with
+<br>
+
+#### omen.breadcrumbEllipsis
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
+description:&nbsp;*(Boolean)* If true the breadcrumb will try to ellipse itself at some point to make it readable, if set to false, a scroll bar will be display instead.
+<br>
+
+#### omen.documentEmbedViewer
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`https://docs.google.com/gview?url=###URL###&embedded=true`<br>
+description:&nbsp;*(Url String|False)* An url which will be loaded in an iframe to display office documents (Writer/Word/Powerpoint/Calc/Excel/...). You will have to set ###URL### somewhere to let omen pass the file url allowing for your endpoint to load the actual file. Default is google viewer. If you want to disable this feature just put false in it.
+<br>
+
+#### omen.enableShorcuts
+default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
+description:&nbsp;*(Boolean)* Enable keyboard based shortcuts (hotkeys)
+<br>
+
+#### omen.shorcuts
+default:
+
+    [
+        'u' => 'upload',
+        'i' => 'iconview',
+        'l' => 'listview',
+        'f' => 'newfile',
+        'g' => 'newdirectory',
+        'j' => 'about',
+        'q' => 'leftpannel',
+        '1' => 'filterfiles',
+        '2' => 'filterarchives',
+        '3' => 'filterimages',
+        '4' => 'filtervideo',
+        '5' => 'filteraudio',
+        'r' => 'reload',
+        'a' => 'sortalpha',
+        'd' => 'sortdate',
+        's' => 'sortsize',
+        't' => 'sorttype'
+    ]
+description:&nbsp;*(Array)* These are the letter of keyboard allowed to work with alt, eg: press <kbd>ALT</kbd>&nbsp;**+**&nbsp;<kbd>J</kdb> will display the about modal page.
+<br>
+
+#### omen.csp
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
 description:&nbsp;*(Boolean)* Set to true to double on files to trigger the default action (view, or download), if set to false a single click will trigger this action.
 <br>
