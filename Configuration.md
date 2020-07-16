@@ -29,7 +29,7 @@
   * [omen.documentEmbedViewer](#omendocumentembedviewer)
   * [omen.enableShorcuts](#omenenableshorcuts)
   * [omen.shorcuts](#omenshorcuts)
-  * [omen.csp](#omencsp)useXFrameOptions
+  * [omen.csp](#omencsp)
   * [omen.useXFrameOptions](#oemnusexframeoptions)
   * *[omen.omenIsLoaded](#omenomenisloaded)*
 
