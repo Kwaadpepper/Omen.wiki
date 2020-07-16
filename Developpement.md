@@ -2,10 +2,10 @@
 
 - [Generalitiies](generalities)
   - [Api](api)
-  - [Front office](frontoffice)
-  - [Sass compilation](sasscompilation)
+  - [Front office](front-office)
+  - [Sass compilation](sass-compilation)
 - [Compilation](generalities)
-- [Development environment](developmentenvironment)
+- [Development environment](development-environment)
 
 
 ## Generalities
