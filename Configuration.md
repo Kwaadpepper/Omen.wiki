@@ -301,5 +301,5 @@ description:&nbsp;*(Boolean)* Send X-Frame-Options header, `false` => `deny`, `t
 
 #### omen.omenIsLoaded
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`true`<br>
-description:&nbsp;*(Boolean)* **Do not touch this, this is kind of a hack to allow omen to load without publishing config first.
+description:&nbsp;*(Boolean)* **Do not touch this, this is kind of a hack to allow omen to load without publishing config first.**
 <br>
