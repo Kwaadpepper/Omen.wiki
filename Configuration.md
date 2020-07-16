@@ -51,42 +51,50 @@ default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`config('app.debug')`<br
 description:&nbsp;*(Boolean)* You can change this value on your laravel config file or turn on debug here, it will turn on debug for the entire laravel project.
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.urlPrefix
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`omenfilemanager`<br>
 description:&nbsp;*(String)* Set a string here to set the base url used to display omen file manager. Be warn that it will not work if it matches an existing file or an already existing route.
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.publicDisk
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`config('filesystems.public')`<br>
 description:&nbsp;*(Laravel Disk config array)* This is the disk used for uploaded files, you can set the system you like, local storage, S3 or FTP. As supported by Laravel. The disk can be public or private.
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.publicPath
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`omen/uploads`<br>
 description:&nbsp;*(String)* The relative path where to store uploaded files
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.privateDisk
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`config('filesystems.default')`<br>
 description:&nbsp;*(Laravel Disk config array)* This is the disk used for omen working files, you can set the system you like, local storage, S3 or FTP. As supported by Laravel. The disk has to be private. It is recommended to be local.
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.privatePath
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`omen/private`<br>
 description:&nbsp;*(String)* The relative path where to store omen working files. It has to be different from public folder.
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.defaultVisibility
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`private`<br>
 description:&nbsp;*(String)* The visibility set for uploaded file.<br>
 accepted:&nbsp;&nbsp;`private` or `public`
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.showFileTypes
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 'file', 'image', 'video', 'audio', 'archive' ]`<br>
 description:&nbsp;*(Array)* File types to display, this does not prevent from uploading some file types, yet?<br>
 <br>
 
+<p align=right><a href="#configuration">↑ up</a></p>
 #### omen.autorizedUploadExtensions
 default:
 
