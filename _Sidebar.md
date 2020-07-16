@@ -3,3 +3,4 @@
 ### [Installation](Installation)
 ### [Configuration](Configuration)
 ### [Developpement](Developpement)
+### [How to contribute](How-to-contribute)
