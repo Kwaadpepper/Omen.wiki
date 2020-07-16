@@ -45,6 +45,7 @@ Available elements are `--tag=config, --tag=assets, --tag=views, --tag=lang` eg:
 
 The config file can be found in `app/config/omen.php` [after you published it](#overriding-elements).
 
+<p align=left><a href="#configuration">↑ up</a></p>
 #### omen.debug
 default:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`config('app.debug')`<br>
 description:&nbsp;*(Boolean)* You can change this value on your laravel config file or turn on debug here, it will turn on debug for the entire laravel project.
